@@ -173,7 +173,7 @@ a.text-link:hover { text-decoration-color: #37352f; }
   flex-shrink: 0;
   width: 52px;
   white-space: nowrap;
-  text-align: right;
+  text-align: left;
 }
 
 /* Links row */
@@ -205,3 +205,7 @@ a.text-link:hover { text-decoration-color: #37352f; }
 .crop-bottom {
   object-position: 65% 70%;
 }
+
+/* Selected publications */
+.inv-list small strong { font-weight: 600; color: #37352f; }
+.more-link { margin-top: 14px; font-size: 0.875rem; }
